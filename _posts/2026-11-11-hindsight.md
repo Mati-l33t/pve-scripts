@@ -3,7 +3,7 @@ layout: post
 title: "Hindsight"
 date: 2026-11-11 00:00:00 +0000
 categories: ["AI / Coding & Dev-Tools"]
-tags: [hindsight, lxc, ai-coding-dev-tools, updateable, dev]
+tags: [hindsight, lxc, ai-coding-dev-tools, updateable]
 description: "Hindsight is an open-source memory server for AI agents. Agents retain conversations and documents into memory banks, then recall facts, entities and their history, or reflect on them, through a REST API, SDKs and an MCP server."
 icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/hindsight.webp"
 #image:
@@ -11,16 +11,11 @@ icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/hindsight.webp"
 #  alt: Hindsight
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/ct/hindsight.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/hindsight.sh)"
 ```
 <div class="resource-bar">
   <span class="res-pill res-cpu">CPU: 2 cores</span>

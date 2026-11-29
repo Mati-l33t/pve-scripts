@@ -3,7 +3,7 @@ layout: post
 title: "CloudPanel"
 date: 2026-11-16 00:00:00 +0000
 categories: ["Webservers & Proxies"]
-tags: [cloudpanel, lxc, webservers-proxies, updateable, dev]
+tags: [cloudpanel, lxc, webservers-proxies, updateable]
 description: "CloudPanel is a free server control panel for hosting PHP, Node.js, Python, static sites and reverse proxies. It manages NGINX vhosts, PHP-FPM versions, databases, Let's Encrypt certificates, Varnish page cache, cron jobs, SFTP users and backups from one web interface or the clpctl CLI."
 icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/cloudpanel.webp"
 #image:
@@ -11,16 +11,11 @@ icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/cloudpanel.webp"
 #  alt: CloudPanel
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/ct/cloudpanel.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/cloudpanel.sh)"
 ```
 <div class="resource-bar">
   <span class="res-pill res-cpu">CPU: 2 cores</span>
