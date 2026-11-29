@@ -3,7 +3,7 @@ layout: post
 title: "Waydroid"
 date: 2026-05-26 00:00:00 +0000
 categories: ["AI / Coding & Dev-Tools"]
-tags: [waydroid-vm, vm, ai-coding-dev-tools, containers-docker, dev]
+tags: [waydroid-vm, vm, ai-coding-dev-tools, containers-docker]
 description: "Waydroid boots a full Android system in a container on a regular Linux system and shows Android apps natively through a Wayland compositor. This VM runs it on Ubuntu 24.04 or Debian 13."
 icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/waydroid.webp"
 #image:
@@ -11,16 +11,11 @@ icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/waydroid.webp"
 #  alt: Waydroid
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/vm/waydroid-vm.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/vm/waydroid-vm.sh)"
 ```
 <div class="resource-bar">
   <span class="res-pill res-cpu">CPU: 4 cores</span>

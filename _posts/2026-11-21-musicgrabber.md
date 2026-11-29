@@ -3,7 +3,7 @@ layout: post
 title: "MusicGrabber"
 date: 2026-11-21 00:00:00 +0000
 categories: ["Files & Downloads"]
-tags: [musicgrabber, lxc, files-downloads, updateable, dev]
+tags: [musicgrabber, lxc, files-downloads, updateable]
 description: "MusicGrabber is a self-hosted music downloader for grabbing one song or a whole album at a time. It searches YouTube, SoundCloud, Monochrome and Soulseek, files tagged tracks into your library, and keeps it current with watched playlists from nine platforms, watched MusicBrainz artists and automatic quality upgrades."
 icon: "https://gitlab.com/g33kphr33k/musicgrabber/-/raw/main/static/MusicGrabberIcon.webp"
 #image:
@@ -11,16 +11,11 @@ icon: "https://gitlab.com/g33kphr33k/musicgrabber/-/raw/main/static/MusicGrabber
 #  alt: MusicGrabber
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/ct/musicgrabber.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/musicgrabber.sh)"
 ```
 <div class="resource-bar">
   <span class="res-pill res-cpu">CPU: 2 cores</span>

@@ -3,7 +3,7 @@ layout: post
 title: "ChirpStack"
 date: 2026-11-13 00:00:00 +0000
 categories: ["IoT & Smart Home"]
-tags: [chirpstack, lxc, iot-smart-home, updateable, dev]
+tags: [chirpstack, lxc, iot-smart-home, updateable]
 description: "ChirpStack is an open-source LoRaWAN Network Server. It manages gateways, devices and applications, handles device activation and the LoRaWAN MAC layer, and forwards uplink data to MQTT, HTTP and many other integrations."
 icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/chirpstack.webp"
 #image:
@@ -11,16 +11,11 @@ icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/chirpstack.webp"
 #  alt: ChirpStack
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/ct/chirpstack.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/chirpstack.sh)"
 ```
 <div class="resource-bar">
   <span class="res-pill res-cpu">CPU: 2 cores</span>
