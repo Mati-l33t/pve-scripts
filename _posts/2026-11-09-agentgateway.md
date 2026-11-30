@@ -3,7 +3,7 @@ layout: post
 title: "agentgateway"
 date: 2026-11-09 00:00:00 +0000
 categories: ["AI / Coding & Dev-Tools"]
-tags: [agentgateway, lxc, ai-coding-dev-tools, webservers-proxies, updateable, dev]
+tags: [agentgateway, lxc, ai-coding-dev-tools, webservers-proxies, updateable]
 description: "agentgateway is an open-source proxy for AI agents, from the Linux Foundation. It sits in front of MCP servers, LLM providers and HTTP APIs, and adds authentication, authorization, rate limits and observability, so agents can reach tools without holding the upstream credentials."
 icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/agentgateway.webp"
 #image:
@@ -11,16 +11,11 @@ icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/agentgateway.webp"
 #  alt: agentgateway
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/ct/agentgateway.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/agentgateway.sh)"
 ```
 <div class="resource-bar">
   <span class="res-pill res-cpu">CPU: 1 cores</span>
