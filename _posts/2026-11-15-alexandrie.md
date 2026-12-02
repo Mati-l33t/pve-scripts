@@ -3,7 +3,7 @@ layout: post
 title: "Alexandrie"
 date: 2026-11-15 00:00:00 +0000
 categories: ["Documents & Notes"]
-tags: [alexandrie, lxc, documents-notes, updateable, dev]
+tags: [alexandrie, lxc, documents-notes, updateable]
 description: "Alexandrie is a self-hosted knowledge base and note-taking app built around an extended Markdown editor with LaTeX, diagrams and custom containers. Notes are organized in workspaces, categories and nested documents, can be shared with other users and stay available offline as an installable PWA."
 icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/alexandrie.webp"
 #image:
@@ -11,16 +11,11 @@ icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/alexandrie.webp"
 #  alt: Alexandrie
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/ct/alexandrie.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/alexandrie.sh)"
 ```
 <div class="resource-bar">
   <span class="res-pill res-cpu">CPU: 2 cores</span>
