@@ -3,7 +3,7 @@ layout: post
 title: "MediaWiki"
 date: 2026-11-13 00:00:00 +0000
 categories: ["Documents & Notes"]
-tags: [mediawiki, lxc, documents-notes, updateable, dev]
+tags: [mediawiki, lxc, documents-notes, updateable]
 description: "MediaWiki is the wiki software behind Wikipedia, built for collaborative documentation at any scale. Every page keeps a full revision history, and templates, categories, file uploads and a visual editor make it easy to structure and grow a knowledge base. Thousands of extensions add features like Lua modules, syntax highlighting and two-factor login."
 icon: "https://cdn.jsdelivr.net/gh/wikimedia/mediawiki@master/resources/assets/mediawiki_compact.svg"
 #image:
@@ -11,16 +11,11 @@ icon: "https://cdn.jsdelivr.net/gh/wikimedia/mediawiki@master/resources/assets/m
 #  alt: MediaWiki
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/ct/mediawiki.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/mediawiki.sh)"
 ```
 <div class="resource-bar">
   <span class="res-pill res-cpu">CPU: 2 cores</span>
