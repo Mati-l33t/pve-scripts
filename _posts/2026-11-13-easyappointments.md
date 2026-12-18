@@ -3,7 +3,7 @@ layout: post
 title: "Easy!Appointments"
 date: 2026-11-13 00:00:00 +0000
 categories: ["Automation & Scheduling"]
-tags: [easyappointments, lxc, automation-scheduling, business-erp, updateable, dev]
+tags: [easyappointments, lxc, automation-scheduling, business-erp, updateable]
 description: "Easy!Appointments is a self-hosted appointment scheduler that lets customers book appointments online from a public booking page. Admins manage services, providers, working plans and secretaries in a backend calendar, with email notifications, Google Calendar and CalDAV sync, LDAP login and a REST API."
 icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/easy-appointments.webp"
 #image:
@@ -11,16 +11,11 @@ icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/easy-appointments.web
 #  alt: Easy!Appointments
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/ct/easyappointments.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/easyappointments.sh)"
 ```
 <div class="resource-bar">
   <span class="res-pill res-cpu">CPU: 1 cores</span>
