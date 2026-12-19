@@ -3,7 +3,7 @@ layout: post
 title: "Kali Linux"
 date: 2026-12-18 00:00:00 +0000
 categories: [Operating Systems]
-tags: [kalilinux-vm, vm, operating-systems, dev]
+tags: [kalilinux-vm, vm, operating-systems]
 description: "Kali Linux is a Debian-based distribution for penetration testing, security research and digital forensics, maintained by OffSec. This creates a VM from the official prebuilt QEMU image with the Xfce desktop and the default tool set."
 icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/kali-linux.webp"
 #image:
@@ -11,16 +11,11 @@ icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/kali-linux.webp"
 #  alt: Kali Linux
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/vm/kalilinux-vm.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/vm/kalilinux-vm.sh)"
 ```
 <div class="resource-bar">
   <span class="res-pill res-cpu">CPU: 2 cores</span>
