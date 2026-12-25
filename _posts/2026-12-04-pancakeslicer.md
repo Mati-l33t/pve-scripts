@@ -3,7 +3,7 @@ layout: post
 title: "PancakeSlicer"
 date: 2026-12-04 00:00:00 +0000
 categories: [Miscellaneous]
-tags: [pancakeslicer, lxc, miscellaneous, updateable, dev]
+tags: [pancakeslicer, lxc, miscellaneous, updateable]
 description: "PancakeSlicer is a self-hostable, web-based slicer for non-planar 3D printing, built on the OrcaSlicer engine. One central instance gives a whole household or makerspace a single shared set of printers, filaments and profiles reachable from any browser, with dynamic profiles that adapt to nozzle size and layer height instead of a profile per combination."
 icon: "https://raw.githubusercontent.com/ZimengXiong/PancakeSlicer/main/web/public/logo.svg"
 #image:
@@ -11,16 +11,11 @@ icon: "https://raw.githubusercontent.com/ZimengXiong/PancakeSlicer/main/web/publ
 #  alt: PancakeSlicer
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/ct/pancakeslicer.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/pancakeslicer.sh)"
 ```
 <div class="resource-bar">
   <span class="res-pill res-cpu">CPU: 4 cores</span>
