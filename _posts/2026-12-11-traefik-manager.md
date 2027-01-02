@@ -3,7 +3,7 @@ layout: post
 title: "Traefik Manager"
 date: 2026-12-11 00:00:00 +0000
 categories: ["Webservers & Proxies"]
-tags: [traefik-manager, addon, webservers-proxies, updateable, dev]
+tags: [traefik-manager, addon, webservers-proxies, updateable]
 description: "Traefik Manager is a web UI for Traefik that manages routes, middlewares, services and TLS options without hand-written YAML. It also shows certificates, access logs, CrowdSec decisions and the live Traefik state, and includes an editor for the static config."
 icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/traefik-manager.webp"
 #image:
@@ -11,16 +11,11 @@ icon: "https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/traefik-manager.webp"
 #  alt: Traefik Manager
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/tools/addon/traefik-manager.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/addon/traefik-manager.sh)"
 ```
 
 ## Notes

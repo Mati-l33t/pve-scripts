@@ -3,7 +3,7 @@ layout: post
 title: "Freqtrade"
 date: 2026-12-22 00:00:00 +0000
 categories: ["Finance & Budgeting"]
-tags: [freqtrade, lxc, finance-budgeting, updateable, dev]
+tags: [freqtrade, lxc, finance-budgeting, updateable]
 description: "Freqtrade is a crypto trading bot written in Python that runs your own strategies against all major exchanges. It supports dry-run paper trading, backtesting, hyperparameter optimisation and machine-learning based strategies. FreqUI, its web interface, shows open trades, profit and charts and lets you control the bot."
 icon: "https://cdn.jsdelivr.net/gh/freqtrade/freqtrade@develop/docs/images/logo.png"
 #image:
@@ -11,16 +11,11 @@ icon: "https://cdn.jsdelivr.net/gh/freqtrade/freqtrade@develop/docs/images/logo.
 #  alt: Freqtrade
 ---
 
-<div class="dev-callout">
-  <i class="fas fa-code-branch"></i>
-  <div><strong>In Development</strong><br>This script is currently in active development and may be unstable or incomplete. Use in production environments is not recommended.</div>
-</div>
-
 ## Installation
 
 **Default install:**
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/DevScripts/main/ct/freqtrade.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/freqtrade.sh)"
 ```
 <div class="resource-bar">
   <span class="res-pill res-cpu">CPU: 2 cores</span>
